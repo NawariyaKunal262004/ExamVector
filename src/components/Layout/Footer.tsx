@@ -13,7 +13,7 @@ export const Footer: React.FC = () => {
           <div className="space-y-4">
             <h3 className="text-xl font-bold text-blue-400">ExamVector</h3>
             <p className="text-gray-300 text-sm">
-              Secure, offline-first exam platform for Indian students and institutions.
+              Secure, offline-first platform for all competitive exams across India.
               DPDP compliant with blockchain audit trails.
             </p>
           </div>
@@ -28,11 +28,11 @@ export const Footer: React.FC = () => {
               </div>
               <div className="flex items-center space-x-2">
                 <Phone className="h-4 w-4" />
-                <span>+91 98765 43210</span>
+                <span>+91 8949270667</span>
               </div>
               <div className="flex items-center space-x-2">
                 <MapPin className="h-4 w-4" />
-                <span>Mumbai, Maharashtra, India</span>
+                <span>Jaipur, Rajasthan, India</span>
               </div>
             </div>
           </div>
